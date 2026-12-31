@@ -1,5 +1,7 @@
 <h1 align="center">Website Credibility Checker</h1>
 
+Review a website’s trust signals and explore the factors behind its credibility score on a scale from 0 to 100.
+
 <p align="center">
   Enter a website URL to get a trust score out of 100 and see which details raised or lowered it.
 </p>
