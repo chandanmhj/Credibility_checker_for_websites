@@ -25,6 +25,14 @@ class RepositorySmoke(unittest.TestCase):
                 for key in required:
                     self.assertEqual(keys.count(key), 1, key)
 
+    def test_python_sources_compile(self):
+        for relative in (
+            'app.py',
+            'credibility_checker.py',
+        ):
+            with self.subTest(path=relative):
+                compile((ROOT / relative).read_bytes(), relative, "exec")
+
 
 if __name__ == "__main__":
     unittest.main()
